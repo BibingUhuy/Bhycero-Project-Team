@@ -1,3 +1,5 @@
+<img src="/assets/banner-bg-ai.png">
+
 # ✦ BHYCERO AI
  
 ### Your Ideas. Our Intelligence. Endless Possibilities.
