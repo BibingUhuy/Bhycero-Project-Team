@@ -1,4 +1,4 @@
-<img src="/assets/banner-bg-ai.png">
+<img alat="Bhycero.AI" src="/assets/banner-bg-ai.png">
 
 # ✦ BHYCERO AI
  
