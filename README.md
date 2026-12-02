@@ -60,7 +60,7 @@ Let's Cut AI merupakan tools berbasis Artificial Intelligence yang dirancang unt
 - Akses langsung melalui browser.
 
  
-🔗 **Website:** https://letscut-ai.bhycero.web.id/
+🔗 **Website:** <a src="https://letscut-ai.bhycero.web.id/">Coba Sekarang!</a>
  
 **Status:** Publicly Available
  
